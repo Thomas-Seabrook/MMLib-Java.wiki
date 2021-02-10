@@ -45,3 +45,5 @@ Once the match is concluded, call the registerMatch method to calculate the resu
 The SimplePlayer class contains methods for setting a minimum and maximum ELO. By default, a player has a minimum ELO of 0 and no maximum. To change this, access the player with getPlayer and use setProcessMode to change this. The three possible variants are as follows:
 
 > REJECT: The system will reject all operations that would take the ELO above the maximum or below the minimum
+> FORCE: The system will process all operations with no regard for the max or min
+> CUTOFF: The system will, when asked to change the ELO to above the maximum, set it to the minimum, and the same for the minimum. This is the default.
