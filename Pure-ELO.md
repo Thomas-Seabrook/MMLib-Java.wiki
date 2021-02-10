@@ -1,10 +1,6 @@
 # Overview
 The pure ELO matchmaker is a direct implementation of an ELO matchmaking system with no bells or whistles, designed for when you just need a matchmaker for your 1v1 game with no additional bloat.
 
-## Implementation
-Download the MMLib-x.y.zR/J.jar file from this repository
-
-Add it the same way you would add any other Java Library
 
 ## Useage
 To start, create a new PureELOMatchmaker object. This contains all the methods needed to utilise the functionality, and is in the package com.seabrookte.MMLib.Matchmakers.
